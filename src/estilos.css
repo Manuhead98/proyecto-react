@@ -1,0 +1,8 @@
+body {
+    background: #ffff;
+}
+
+.card-img-top {
+    object-fit: contain;
+    height: 180px;
+}
